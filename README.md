@@ -384,6 +384,10 @@ The workshop will take place in the Francis Crick Institute, London, UK.
 
 You can find the slides for the course [at this link](https://drive.google.com/drive/folders/1m5AtiSYR-A3EO_3N_CFf-iAnq1dFiEm1?usp=sharing)
 
+# Additional resources
+
+You can find the additional resources mentioned during the course [at this link](https://docs.google.com/document/d/1I65fbQD5dntbMDNMp1xri1b1jm5m8-zhl-3FcKDuAH4/edit?usp=sharing)
+
 <p align="center">
 	<img width="10%" src="./Resources/CRICK_Logo.png" alt="Crick Logo"> <img width="15%" src="./Resources/ccp_volumeEM_logo.png" alt="CCP Logo"> 
 </p>
