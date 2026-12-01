@@ -158,7 +158,7 @@ Registration to this workshop has now closed.
 			<td></td>
 			<td colspan=3>
 				<ul>
-				<li>Mariam Demir and Martin Jones</li>
+				<li>Martin Jones</li>
 				<ul>
 					<li>Manual segmentation using Labkit</li>
 					<li>Segmenting objects using machine learning algorithms in ilastik</li>
@@ -181,6 +181,7 @@ Registration to this workshop has now closed.
 				<ul>
 				<li>Mariam Demir and Martin Jones</li>
 				<ul>
+					<li>Brief introduction to napari</li>
 					<li>Deep Learning segmentation with Empanada</li>
 				</ul>
 				</ul>
@@ -223,10 +224,11 @@ Registration to this workshop has now closed.
 			<td></td>
 			<td colspan=3>
 				<ul>
-				<li>Cameron Shand and Martin Jones</li>
+				<li>Cameron Shand, Mariam Demir and Daniel Krentzel</li>
 				<ul>
+					<li>Building scalable pipelines</li>
 					<li>Implementing machine learning segmentation with AI OnDemand</li>
-					<li>Introducing containers</li>
+					<li>Some ongoing developments</li>
 				</ul>
 				</ul>
 			</td>
