@@ -18,6 +18,7 @@ Registration to this workshop has now closed.
 * [Daniel Krentzel, Universitat Zurich](https://www.mls.uzh.ch/en/research/uhlmann/groupmembers.html)
 * [Fiona Young, Francis Crick Institute](https://www.crick.ac.uk/research/find-a-researcher/fiona-young)
 * [Mariam Demir, STFC Scientific Computing](https://www.sc.stfc.ac.uk/team/)
+* [Marie-Charlotte Domart, Francis Crick Institute](https://www.crick.ac.uk/research/find-a-researcher/marie-charlotte-domart)
 * [Martin Jones, Francis Crick Institute](https://www.crick.ac.uk/research/find-a-researcher/martin-jones)
 * [Matthew Hartley, EMBL EBI](https://www.ebi.ac.uk/people/person/matthew-hartley/)
 * [Sara Salgueiro Torres, Francis Crick Institute](https://www.crick.ac.uk/research/find-a-researcher/sara-salgueiro-torres)
