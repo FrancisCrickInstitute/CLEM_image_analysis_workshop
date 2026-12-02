@@ -246,9 +246,10 @@ Registration to this workshop has now closed.
 			<td></td>
 			<td colspan=3>
 				<ul>
-				<li>Marie-Charlotte Domart and Martin Jones</li>
+				<li>Marie-Charlotte Domart, Martin Jones and Joost de Folter</li>
 				<ul>
 					<li>Reconstructing volume EM images from tiles and slices</li>	
+					<li>New developments in automating stitching and alignment</li>	
 				</ul>
 				</ul>
 			</td>
@@ -266,7 +267,7 @@ Registration to this workshop has now closed.
 			<td></td>
 			<td colspan=3>
 				<ul>
-				<li>Daniel Krentzel</li>
+				<li>Martin Jones and Daniel Krentzel</li>
 				<ul>
 					<li>Manual and automatic multimodal registration</li>
 				</ul>
